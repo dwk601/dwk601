@@ -45,7 +45,7 @@ I build internal tools, custom ERP workflows and reporting automation. On my own
 
 <img src="assets/sec-recent.svg" alt="Recently shipped" width="100%">
 
-- **[rift-console](https://github.com/dwk601/rift-console)** &middot; Correct MigrationSQL caller comment &middot; <sub>5d ago</sub>
+- **[rift-console](https://github.com/dwk601/rift-console)** &middot; Correct MigrationSQL caller comment &middot; <sub>6d ago</sub>
 - **[kstack](https://github.com/dwk601/kstack)** &middot; Add kstack-no-comments skill &middot; <sub>2w ago</sub>
 - **[uscis_gongu](https://github.com/dwk601/uscis_gongu)** &middot; Fix onboarding profile auth coverage and field states &middot; <sub>3w ago</sub>
 - **[ga-health-inspect](https://github.com/dwk601/ga-health-inspect)** &middot; Match filter disclosure marker and prune redundant code &middot; <sub>3w ago</sub>
@@ -63,6 +63,6 @@ I build internal tools, custom ERP workflows and reporting automation. On my own
 
 <img src="assets/footer.svg" alt="" width="100%">
 
-<sub>Last refreshed 2026-12-05. <a href="scripts/generate.py">How this page works</a></sub>
+<sub>Last refreshed 2026-12-06. <a href="scripts/generate.py">How this page works</a></sub>
 
 </div>
