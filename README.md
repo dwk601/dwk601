@@ -63,6 +63,6 @@ I build internal tools, custom ERP workflows and reporting automation. On my own
 
 <img src="assets/footer.svg" alt="" width="100%">
 
-<sub>Last refreshed 2026-12-16. <a href="scripts/generate.py">How this page works</a></sub>
+<sub>Last refreshed 2026-12-17. <a href="scripts/generate.py">How this page works</a></sub>
 
 </div>
