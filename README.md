@@ -45,11 +45,11 @@ I build internal tools, custom ERP workflows and reporting automation. On my own
 
 <img src="assets/sec-recent.svg" alt="Recently shipped" width="100%">
 
-- **[kstack](https://github.com/dwk601/kstack)** &middot; Repair PR #14 round 1: NO_CI merge gate, watch table, drift, audit an… &middot; <sub>1d ago</sub>
-- **[koreaRentalETL](https://github.com/dwk601/koreaRentalETL)** &middot; perf(build): reuse BuildKit caches and avoid unnecessary rebuilds &middot; <sub>2d ago</sub>
-- **[rift-console](https://github.com/dwk601/rift-console)** &middot; perf(build): reuse BuildKit caches and avoid unnecessary rebuilds &middot; <sub>2d ago</sub>
-- **[takt_shift](https://github.com/dwk601/takt_shift)** &middot; perf(build): reuse BuildKit caches and avoid unnecessary rebuilds &middot; <sub>2d ago</sub>
-- **[ga_health_inspect_etl](https://github.com/dwk601/ga_health_inspect_etl)** &middot; perf(build): reuse BuildKit caches and avoid unnecessary rebuilds &middot; <sub>2d ago</sub>
+- **[takt_shift](https://github.com/dwk601/takt_shift)** &middot; perf(build): reuse BuildKit caches and avoid unnecessary rebuilds &middot; <sub>20h ago</sub>
+- **[uscis_gongu](https://github.com/dwk601/uscis_gongu)** &middot; perf(build): reuse BuildKit caches and avoid unnecessary rebuilds &middot; <sub>20h ago</sub>
+- **[ga-health-inspect](https://github.com/dwk601/ga-health-inspect)** &middot; perf(build): reuse BuildKit caches and avoid unnecessary rebuilds &middot; <sub>20h ago</sub>
+- **[kstack](https://github.com/dwk601/kstack)** &middot; Repair PR #14 round 1: NO_CI merge gate, watch table, drift, audit an… &middot; <sub>2d ago</sub>
+- **[koreaRentalETL](https://github.com/dwk601/koreaRentalETL)** &middot; perf(build): reuse BuildKit caches and avoid unnecessary rebuilds &middot; <sub>3d ago</sub>
 
 <br>
 
@@ -63,6 +63,6 @@ I build internal tools, custom ERP workflows and reporting automation. On my own
 
 <img src="assets/footer.svg" alt="" width="100%">
 
-<sub>Last refreshed 2026-12-17. <a href="scripts/generate.py">How this page works</a></sub>
+<sub>Last refreshed 2026-12-18. <a href="scripts/generate.py">How this page works</a></sub>
 
 </div>
