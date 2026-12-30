@@ -298,7 +298,7 @@ def build_header():
     )
     write(
         "header.svg",
-        svg(W, H, body, "Dongwook Kim, AI Engineer and full-stack developer", CFG["headline"], defs),
+        svg(W, H, body, "Dongwook Kim, AI Forward Deployed Engineer", CFG["headline"], defs),
     )
 
 

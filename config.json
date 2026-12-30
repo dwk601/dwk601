@@ -1,14 +1,14 @@
 {
   "login": "dwk601",
   "name": "Dongwook Kim",
-  "eyebrow": "AI ENGINEER  ·  FULL-STACK  ·  BUFORD, GA",
+  "eyebrow": "AI FORWARD DEPLOYED ENGINEER  ·  BUFORD, GA",
   "headline": "I build AI tools that replace manual office work.",
   "availability": "Open to AI and automation projects",
   "typed": [
     "automating office work at Alfrex USA",
     "self-hosting my own web apps",
     "writing skills for coding agents",
-    "studying data science at Georgia Tech"
+    "studying analytics at Georgia Tech"
   ],
   "links": [
     {
@@ -115,6 +115,7 @@
       "items": [
         "Claude Code",
         "Codex",
+        "AI orchestration",
         "MCP",
         "Agent skills",
         "Prompt engineering",
