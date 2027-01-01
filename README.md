@@ -45,11 +45,11 @@ I build AI agents and internal software for sales and operations teams. On my ow
 
 <img src="assets/sec-recent.svg" alt="Recently shipped" width="100%">
 
-- **[kstack](https://github.com/dwk601/kstack)** &middot; Add testing guidance to AGENTS.md &middot; <sub>13h ago</sub>
-- **[ga-health-inspect](https://github.com/dwk601/ga-health-inspect)** &middot; Apply Show more rows only to the page they were requested for &middot; <sub>6d ago</sub>
-- **[penny](https://github.com/dwk601/penny)** &middot; Keep the number pad still while the editor slides in &middot; <sub>7d ago</sub>
-- **[takt_shift](https://github.com/dwk601/takt_shift)** &middot; perf(build): reuse BuildKit caches and avoid unnecessary rebuilds &middot; <sub>13d ago</sub>
-- **[uscis_gongu](https://github.com/dwk601/uscis_gongu)** &middot; perf(build): reuse BuildKit caches and avoid unnecessary rebuilds &middot; <sub>13d ago</sub>
+- **[kstack](https://github.com/dwk601/kstack)** &middot; Replace external verification with outside-started agent registration &middot; <sub>4h ago</sub>
+- **[koreaJobApiV2](https://github.com/dwk601/koreaJobApiV2)** &middot; docs: align watermark resets and search readiness with v4 &middot; <sub>22h ago</sub>
+- **[ga-health-inspect](https://github.com/dwk601/ga-health-inspect)** &middot; Apply Show more rows only to the page they were requested for &middot; <sub>7d ago</sub>
+- **[penny](https://github.com/dwk601/penny)** &middot; Keep the number pad still while the editor slides in &middot; <sub>8d ago</sub>
+- **[takt_shift](https://github.com/dwk601/takt_shift)** &middot; perf(build): reuse BuildKit caches and avoid unnecessary rebuilds &middot; <sub>2w ago</sub>
 
 <br>
 
@@ -63,6 +63,6 @@ I build AI agents and internal software for sales and operations teams. On my ow
 
 <img src="assets/footer.svg" alt="" width="100%">
 
-<sub>Last refreshed 2026-12-31. <a href="scripts/generate.py">How this page works</a></sub>
+<sub>Last refreshed 2027-01-01. <a href="scripts/generate.py">How this page works</a></sub>
 
 </div>
